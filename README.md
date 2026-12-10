@@ -1,5 +1,5 @@
 [readme.md](https://github.com/user-attachments/files/36181258/readme.md)
-# Megingjord Carry Weight v1.0.0.0 (`MegingjordCarryWeight`)
+# Megingjord Carry Weight v1.0.0 (`MegingjordCarryWeight`)
 
 A lightweight Valheim BepInEx plugin that scales the carry weight bonus of **Megingjord** (`BeltStrength`) based on its item quality level (`★1` through `★7`), designed to pair seamlessly with **RecipeManager** and **MeadWorks: Crafting**.
 
